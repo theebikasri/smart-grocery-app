@@ -2,7 +2,7 @@
 
 A modern and user-friendly grocery shopping web application designed to make everyday shopping easier. Browse grocery products, manage shopping lists, and organize cart items through a clean and responsive interface.
 
-## ✨ Features
+## Features
 
 - **Product Browsing** – Explore available grocery products through an intuitive interface.
 - **Shopping Cart** – Add, remove, and manage products in your cart.
@@ -11,7 +11,7 @@ A modern and user-friendly grocery shopping web application designed to make eve
 - **Persistent Storage** – Maintain cart and shopping data using browser local storage.
 - **Responsive Design** – Access the application across desktop and mobile devices.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -21,7 +21,7 @@ A modern and user-friendly grocery shopping web application designed to make eve
 | CSS | Styling and responsive layouts |
 | localStorage | Client-side data persistence |
 
-## 🚀 Getting Started
+## Getting Started
 
 Follow these steps to run the project locally.
 
@@ -57,7 +57,7 @@ Visit:
 http://localhost:3000
 ```
 
-## 💡 How It Works
+## How It Works
 
 1. Browse the available grocery products.
 2. Add your preferred items to the shopping cart.
@@ -65,11 +65,11 @@ http://localhost:3000
 4. Create and manage your grocery shopping list.
 5. Your saved shopping data remains available through local storage.
 
-## 🎯 Project Objective
+## Project Objective
 
 The goal of this project is to simplify grocery shopping through an interactive web interface, reusable React components, dynamic state management and persistent client-side storage.
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - User registration and login.
 - Product search and category filtering.
@@ -78,6 +78,3 @@ The goal of this project is to simplify grocery shopping through an interactive 
 - Backend database integration.
 - Personalized shopping recommendations.
 
----
-
-⭐ If you find this project interesting, consider giving the repository a star!
